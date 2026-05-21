@@ -1,15 +1,16 @@
-import { type FC } from "react";
+import { type FC, type RefObject } from "react";
 import styles from './Recipes.module.scss';
 import { RecipeCard, Tag } from "@/components";
 import type { TRecipe } from "@/types";
 
 type TRecipesProps = {
+  scrollRef: RefObject<HTMLElement | null>;
   recipes?: TRecipe[];
 };
 
-const Recipes: FC<TRecipesProps> = ({recipes}) => {
+const Recipes: FC<TRecipesProps> = ({scrollRef, recipes}) => {
   return (
-    <section className={styles.recipes}>
+    <section className={styles.recipes} ref={scrollRef}>
         <div className={styles.recipes__heading}>
           <Tag content="recipes" />
           <h2 className={styles.heading__title}>Embark on a journey</h2>
@@ -17,7 +18,6 @@ const Recipes: FC<TRecipesProps> = ({recipes}) => {
             With our diverse collection of recipes we have something to satisfy every palate.
           </p>
         </div>
-        {/* <RecipeCard img={hero} title="Recipe 1" prepTime={30} difficulty={"easy"} servings={5} /> */}
         <div className={styles.recipes__content}>
           {recipes?.map((recipe) => (
             <RecipeCard
