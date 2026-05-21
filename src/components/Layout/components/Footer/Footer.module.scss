@@ -1,0 +1,37 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 24px 40px;
+    gap: 15px;
+    background: #262522;
+    border-radius: 32px;
+
+
+    &__copyright {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 120%;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+        color: rgba(240, 235, 225, 0.6);
+    }
+
+    &__nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 32px;
+        width: 100%;
+        padding-bottom: 10px;
+        border-bottom: 1px solid rgba(240, 235, 225, 0.08);
+    }
+}
+
+.nav__link {
+    text-transform: uppercase;
+    color: #F0EBE1;
+    font-weight: 600;
+    text-decoration: none;
+}
