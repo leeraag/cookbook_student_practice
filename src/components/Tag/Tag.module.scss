@@ -1,0 +1,19 @@
+.tag {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 8px;
+    width: 76px;
+    height: 24px;
+    background: #EE6352;
+    border-radius: 24px;
+
+    &__content {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 16px;
+        text-transform: uppercase;
+        color: #F0EBE1;
+    }
+}

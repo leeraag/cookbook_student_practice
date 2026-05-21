@@ -1,10 +1,11 @@
 import { type FC } from "react";
-import { Hero } from "./components";
+import { Explore, Hero } from "./components";
 
 const HomePage: FC = () => {
   return (
     <>
         <Hero />
+        <Explore />
     </>
   );
 };

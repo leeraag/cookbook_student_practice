@@ -1,0 +1,45 @@
+.explore {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    margin: 20px 0;
+    background-color: #C4E5FC;
+    border-radius: 32px;
+
+    &__description {
+        width: 40%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    &__features  {
+        width: 40%;
+    }
+}
+
+.description__title, .description__text {
+    text-align: left;
+}
+
+.description__title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    color: #262522;
+}
+
+.description__text {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.01em;
+    color: rgba(38, 37, 34, 0.8);
+}
