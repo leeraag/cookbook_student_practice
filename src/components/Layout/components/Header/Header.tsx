@@ -1,5 +1,4 @@
 import { type FC } from "react";
-// import { useLocation, useNavigate } from "react-router-dom";
 import logo from "@/assets/logo.svg";
 import styles from "./Header.module.scss";
 import { NavLink } from "react-router-dom";
@@ -7,7 +6,6 @@ import { NAV_LINKS } from "@/constants";
 import { RouteBasePath } from "@/router";
 
 const Header: FC = () => {
-
     return (
         <header className={styles.header}>
             <a href={RouteBasePath.home} className={styles.header__logo}>

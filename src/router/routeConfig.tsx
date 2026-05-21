@@ -1,3 +1,4 @@
+import { HomePage } from "@/pages";
 import type { RouteProps } from "react-router-dom";
 
 enum AppRouters {
@@ -27,7 +28,7 @@ const RoutePath: Record<AppRouters, string> = {
 export const routeConfig: Record<AppRouters, RouteProps> = {
     [AppRouters.HOME]: {
         path: RoutePath.home,
-        element: <p>HOME</p>,
+        element: <HomePage />,
     },
     [AppRouters.RECIPE]: {
         path: RoutePath.recipe,
