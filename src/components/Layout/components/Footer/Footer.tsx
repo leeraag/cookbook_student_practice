@@ -3,7 +3,6 @@ import styles from "./Footer.module.scss";
 import { Link } from "react-router-dom";
 import { NAV_LINKS } from "@/constants";
 
-
 const Footer: FC = () => {
     return (
         <footer className={styles.footer}>
